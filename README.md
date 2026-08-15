@@ -1,2 +1,2 @@
 # hlauderdaleiv.github.io
-repository for employers
+This repository is to showcase some of my skills to potential employers
